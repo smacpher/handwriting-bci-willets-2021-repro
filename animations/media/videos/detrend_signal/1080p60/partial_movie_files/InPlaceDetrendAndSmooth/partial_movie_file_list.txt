@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/2743010386_51083385_2759510249.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/3790338095_4073845205_3718236402.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/3790338095_3494990695_3034547407.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/3790338095_4073845205_7618942.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/3790338095_1693216499_1991319796.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/detrend_signal/1080p60/partial_movie_files/InPlaceDetrendAndSmooth/3790338095_4073845205_4110017072.mp4'

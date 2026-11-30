@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/warp_signal/480p15/partial_movie_files/TimeWarpAlignment/931832650_2848364805_64596194.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/warp_signal/480p15/partial_movie_files/TimeWarpAlignment/1905288516_3513610131_3291801543.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/warp_signal/480p15/partial_movie_files/TimeWarpAlignment/1905288516_4073845205_1625801195.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/warp_signal/480p15/partial_movie_files/TimeWarpAlignment/1905288516_151791963_3682455562.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/warp_signal/480p15/partial_movie_files/TimeWarpAlignment/1905288516_4073845205_4004580634.mp4'

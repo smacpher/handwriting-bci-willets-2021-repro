@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/931832650_1099539578_2820110286.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_3998031290_4160688257.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_4073845205_915925469.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_2829478435_2025676688.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_4073845205_3976757956.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_709545677_891283356.mp4'
+file 'file:/Users/seanmacpherson/clones/willets-2021-handwriting-bci/animations/media/videos/stretch_warp_signal/480p15/partial_movie_files/TimeCompressionFrameByFrame/1905288516_4073845205_499863579.mp4'
