@@ -5,6 +5,7 @@ This repo reproduces the neural-trajectory heatmaps from Willett et al. (2021), 
 - `reproduction.ipynb`: the full walkthrough (blockwise z-scoring, smoothing, time alignment, PCA, heatmaps), with an appendix on affinewarp.
 - `handwritingBCI/`: Willett's code, included as a git submodule. Its `Step1_timeWarp.ipynb` time-aligns the trials.
 - `twpca/`: my fork of [twPCA](https://github.com/ganguli-lab/twpca), ported to TensorFlow 2 (submodule).
+- `report-figures/`: the figures in my writeup, from my original runs.
 - `worklog.md`: notes I kept along the way.
 
 ## Running it
